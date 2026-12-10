@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0.7.1",
+  "versionCode": 13,
+  "versionName": "0.7.2",
   "apk": "CivicLauncher.apk",
-  "sha256": "07d0850726903cf04965cdcb1aefc18fef66586606f401b41af8b92406e01e10",
-  "notes": "Suporte a repositório privado: grave a chave em Ajustes → Chave de atualização"
+  "sha256": "cc1a6d12718e115bee178da532836bbec349a9a0111479cd2a28800ff4cd8993",
+  "notes": "Lê a chave.txt direto do pendrive; engrenagem de Ajustes maior"
 }
