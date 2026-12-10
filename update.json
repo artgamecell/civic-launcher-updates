@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.7.0",
+  "versionCode": 12,
+  "versionName": "0.7.1",
   "apk": "CivicLauncher.apk",
-  "sha256": "985d0d3fb7492498cd7321459b23944abdf1823064a33bca8cb3c9cfd4bbdd0b",
-  "notes": "Primeira versão com atualização pela internet: Ajustes → Procurar atualização."
+  "sha256": "07d0850726903cf04965cdcb1aefc18fef66586606f401b41af8b92406e01e10",
+  "notes": "Suporte a repositório privado: grave a chave em Ajustes → Chave de atualização"
 }
