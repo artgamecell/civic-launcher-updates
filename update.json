@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.8.0",
+  "versionCode": 15,
+  "versionName": "0.9.0",
   "apk": "CivicLauncher.apk",
-  "sha256": "61b794a6b0e29049aba516e214aee288a8f76a5e0d0964920be8d41bf4035705",
-  "notes": "Engrenagem nova em Ajustes; opção Tamanho do texto (padrão Grande); estilo Vidro removido"
+  "sha256": "b572ffb304d622fc0c4f9598e5562e4368283a503627489dce6de13a63816b32",
+  "notes": "Nova tela Ajustes → Limpeza e velocidade: memória livre, apps que podem sair e atalho para opções do desenvolvedor"
 }
